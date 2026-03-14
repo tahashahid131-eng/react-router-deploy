@@ -4,7 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Header from './components/header/header'
 import Home from './components/home/Home'
-import Footer from './components/footer/footer'
+import Footer from './components/Footer/Footer'
 function App() {
   const [count, setCount] = useState(0)
 
